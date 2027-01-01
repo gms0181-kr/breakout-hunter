@@ -1,1 +1,1 @@
-{"status": "unavailable", "source": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts", "checked_at": "2026-12-31T19:29:59.417574+00:00", "events": [], "error": "ValueError: invalid_symbol", "trade_errors": ["halt_feed_unavailable"], "status_counts": {}}
+{"status": "unavailable", "source": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts", "checked_at": "2027-01-01T00:55:43.434854+00:00", "events": [], "error": "ValueError: invalid_symbol", "trade_errors": ["halt_feed_unavailable"], "status_counts": {}}
